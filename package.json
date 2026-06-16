@@ -1,0 +1,15 @@
+{
+  "name": "sistem-maklumat-pelajar",
+  "version": "1.0.0",
+  "description": "Prototaip aplikasi web Sistem Maklumat Pelajar berasaskan API.",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "coverage": "vitest run --coverage"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "latest",
+    "vitest": "latest",
+    "jsdom": "latest"
+  }
+}

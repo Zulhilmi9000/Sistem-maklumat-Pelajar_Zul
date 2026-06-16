@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Log Masuk | Sistem Maklumat Pelajar</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">SMP</a>
+    <nav class="nav">
+      <a href="index.html">Utama</a>
+      <a href="daftar.html">Daftar</a>
+      <a href="login.html" class="active">Log Masuk</a>
+      <a href="carian.html">Carian</a>
+    </nav>
+  </header>
+
+  <main class="container page-wrap narrow">
+    <section class="page-title">
+      <span class="badge">Semakan Data API</span>
+      <h1>Log Masuk</h1>
+      <p>Log masuk menggunakan username dan e-mel. Jika kedua-duanya sepadan dengan data JSONPlaceholder atau data daftar tempatan, log masuk berjaya.</p>
+    </section>
+
+    <form id="loginForm" class="form-card" novalidate>
+      <label for="loginUsername">Username</label>
+      <input type="text" id="loginUsername" placeholder="Contoh: Delphine" />
+
+      <label for="loginEmail">E-mel</label>
+      <input type="email" id="loginEmail" placeholder="Contoh: Chaim_McDermott@dana.io" />
+
+      <button type="submit">Semak & Log Masuk</button>
+    </form>
+
+    <p id="loginMesej" class="status-message" aria-live="polite"></p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Sistem Maklumat Pelajar | Projek Amali Web</p>
+  </footer>
+
+  <script src="assets/js/validation.js"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daftar | Sistem Maklumat Pelajar</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">SMP</a>
+    <nav class="nav">
+      <a href="index.html">Utama</a>
+      <a href="daftar.html" class="active">Daftar</a>
+      <a href="login.html">Log Masuk</a>
+      <a href="carian.html">Carian</a>
+    </nav>
+  </header>
+
+  <main class="container page-wrap">
+    <section class="page-title">
+      <span class="badge">POST API + LocalStorage</span>
+      <h1>Daftar Pelajar</h1>
+      <p>Isi nama dan e-mel pelajar. Data akan dihantar ke API dan disimpan untuk paparan di halaman carian.</p>
+    </section>
+
+    <form id="daftarForm" class="form-card" novalidate>
+      <label for="nama">Nama Pelajar</label>
+      <input type="text" id="nama" placeholder="Contoh: Muhamad Zulhilmi Bin Zulkifli" />
+
+      <label for="email">E-mel</label>
+      <input type="email" id="email" placeholder="Contoh: pelajar@email.com" />
+
+      <div class="hint-box">
+        <strong>Nota:</strong> Username akan dijana secara automatik berdasarkan nama pelajar.
+      </div>
+
+      <button type="submit">Daftar</button>
+    </form>
+
+    <p id="mesej" class="status-message" aria-live="polite"></p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Sistem Maklumat Pelajar | Projek Amali Web</p>
+  </footer>
+
+  <script src="assets/js/validation.js"></script>
+</body>
+</html>

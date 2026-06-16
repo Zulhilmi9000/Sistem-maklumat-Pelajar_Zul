@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carian | Sistem Maklumat Pelajar</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">SMP</a>
+    <nav class="nav">
+      <a href="index.html">Utama</a>
+      <a href="daftar.html">Daftar</a>
+      <a href="login.html">Log Masuk</a>
+      <a href="carian.html" class="active">Carian</a>
+    </nav>
+  </header>
+
+  <main class="container page-wrap wide">
+    <section class="page-title">
+      <span class="badge">GET API + Data Tempatan</span>
+      <h1>Carian Maklumat Pelajar</h1>
+      <p>Tekan butang untuk memaparkan data daripada API dan data pelajar yang telah didaftarkan.</p>
+    </section>
+
+    <section class="search-panel">
+      <label for="keyword">Cari nama atau e-mel</label>
+      <div class="search-row">
+        <input type="text" id="keyword" placeholder="Contoh: Leanne atau pelajar@email.com" />
+        <button type="button" id="btnData">Dapatkan Data API</button>
+      </div>
+      <small>Sumber API: https://jsonplaceholder.typicode.com/users</small>
+    </section>
+
+    <p id="status" class="status-message" aria-live="polite"></p>
+    <div id="senaraiPelajar" class="grid"></div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Sistem Maklumat Pelajar | Projek Amali Web</p>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
